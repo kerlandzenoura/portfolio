@@ -1,0 +1,88 @@
+.nav-links a{
+    text-decoration: none;
+}
+.nav-links a:hover{
+    color: rgb(14, 14, 70);
+}
+
+.container-navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    color: rgb(14, 14, 70);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%; 
+
+}
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    list-style: none;
+    gap: 30px;
+}
+.scr img{
+    width: 40%;
+    height: 200px;
+}
+
+.picture{
+    display: flex;
+    width: 10%;
+    height: auto;
+}
+
+.picture img{
+    width: 200%;
+    height: auto;
+
+}
+.color{
+    color: rgb(14, 14, 70);
+    text-align: center;
+    margin: 20px; 
+}
+.blue{
+    color: rgb(14, 14, 70) ;
+    text-align: center;
+}
+.button{
+    color: black;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+}
+.enter{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.ph{
+    color: rgb(14, 14, 70);
+    text-align: center;
+}
+.em{
+    color: rgb(14, 14, 70);
+    text-align: center;
+}
+.inte{
+    color: rgb(14, 14, 70);
+    text-align: center;
+}
+.me{
+    color: black;
+    text-align: center;
+    margin: 30px;
+}
+.web{
+    color: rgb(14, 14, 70);
+    text-align: center; 
+}
+.foter{
+    align-self: flex-start;
+}

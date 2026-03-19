@@ -1,0 +1,93 @@
+.nav-links a{
+    text-decoration: none;
+}
+.nav-links a:hover{
+    color: rgb(14, 14, 70);
+}
+
+.container-navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    color: rgb(14, 14, 70);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%; 
+
+}
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    list-style: none;
+    gap: 30px;
+}
+.nora{
+    color: rgb(14, 14, 70);
+    text-align: center;
+}
+.touch{
+    display: flex;
+    justify-content: space-around;
+    color: rgb(14, 14, 70);
+    text-align: center;
+}
+.enter{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.ph{
+    color: rgb(14, 14, 70);
+    text-align: center;
+}
+.em{
+    color: rgb(14, 14, 70);
+    text-align: center;
+}
+.inte{
+    color: rgb(14, 14, 70);
+    text-align: center;
+}
+.me{
+    color: black;
+    text-align: center;
+    margin: 30px;
+    padding: 30px;
+}
+.web{
+    color: rgb(14, 14, 70);
+    text-align: center; 
+}
+.loc{
+ color: rgb(14, 14, 70);
+    text-align: center; 
+}
+.table{
+    display: flex;
+    justify-items:center ;
+    gap: 40px;
+    justify-content: space-around;
+}
+.tab{
+    margin-bottom: 100px;
+}
+.div{
+    padding: 15px;
+    padding-right: 200px;
+    color: white;
+}
+input{
+   padding: 15px;
+   padding-right: 200px;
+ }
+.conti{
+    padding-top: 0%;
+color: rgb(14, 14, 70);
+    text-align: right;
+}
